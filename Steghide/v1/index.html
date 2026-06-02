@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steganography Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Image Steganography</h1>
+
+    <div class="box">
+        <h2>1. Encode Message</h2>
+        <input type="file" id="encode-file" accept="image/*">
+        <textarea id="secret-message" placeholder="Type secret message here..."></textarea>
+        <button id="btn-encode">Hide Message</button>
+        <br>
+        <img id="output-image" alt="Result Image" style="display:none; max-width:100%; margin-top:10px;">
+        <a id="download-link" style="display:none; margin-top:10px;" download="encoded.png">Download Image</a>
+    </div>
+
+    <div class="box">
+        <h2>2. Decode Message</h2>
+        <input type="file" id="decode-file" accept="image/*">
+        <button id="btn-decode">Extract Message</button>
+        <textarea id="decoded-message" readonly placeholder="Result will appear here..."></textarea>
+    </div>
+
+    <canvas id="processing-canvas" style="display:none;"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>

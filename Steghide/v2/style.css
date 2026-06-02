@@ -1,0 +1,96 @@
+/* Clean, basic, vertical system font layout */
+body {
+    font-family: system-ui, sans-serif;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px;
+    background: #f9f9f9;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+}
+
+.box {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 1.2rem;
+}
+
+input, textarea, button, a {
+    display: block;
+    width: 100%;
+    margin-top: 12px;
+    box-sizing: border-box;
+}
+
+textarea {
+    height: 80px;
+    padding: 8px;
+}
+
+button {
+    padding: 10px;
+    background: #0076ff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #005ecf;
+}
+
+a {
+    text-align: center;
+    color: #0076ff;
+}
+
+/* Green Styling Accent for the Download Action Button */
+.btn-download {
+    background: #28a745;
+}
+
+.btn-download:hover {
+    background: #218838;
+}
+
+/* Drag and Drop Zone Container Layout styles */
+.drop-zone {
+    max-width: 100%;
+    height: 120px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: 500;
+    font-size: 1rem;
+    cursor: pointer;
+    color: #cccccc;
+    border: 4px dashed #0076ff;
+    border-radius: 8px;
+    background-color: #fafafa;
+    transition: all 0.2s ease-in-out;
+    margin-top: 12px;
+}
+
+.drop-zone--over {
+    border-style: solid;
+    background-color: #e6f2ff;
+    color: #0076ff;
+}
+
+.drop-zone-text {
+    pointer-events: none;
+}
